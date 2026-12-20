@@ -523,3 +523,50 @@ body.midfd-page .midfd-feature-spotlight-image {
     text-align: left;
   }
 }
+
+/* Language switcher visually separated from regular navigation links. */
+.midfd-local-nav .midfd-lang-switch {
+  display: inline-flex;
+  align-items: stretch;
+  margin-left: auto;
+  border-left: 1px solid #9aa6b2;
+  background: #cfd7de;
+}
+
+.midfd-local-nav .midfd-lang-option {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px 5px;
+  border-right: 0;
+  color: #17385b;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.midfd-local-nav .midfd-lang-option + .midfd-lang-option {
+  border-left: 1px solid #b4bcc3;
+}
+
+.midfd-local-nav a.midfd-lang-option:hover {
+  background: #f7f8f9;
+  color: #9b2230;
+  text-decoration: none;
+}
+
+.midfd-local-nav .midfd-lang-option.is-current {
+  background: #173b63;
+  color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .midfd-local-nav .midfd-lang-switch {
+    width: 100%;
+    margin-left: 0;
+    justify-content: flex-end;
+    border-left: 0;
+    border-top: 1px solid #9aa6b2;
+  }
+}
