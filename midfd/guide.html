@@ -30,7 +30,8 @@
     <a href="releases.html">公開履歴</a>
     <a href="design.html">Design Notes</a>
     <a href="index.html#verify">確認情報</a>
-  </nav>
+    <a href="en/" lang="en">English</a>
+</nav>
 
   <main>
     <!-- Page Hero -->
@@ -39,7 +40,7 @@
         <p class="midfd-kicker" style="text-align: center;">Setup Roadmap</p>
         <h1 style="font-size: 2.5rem; text-align: center; margin-bottom: 1rem; color: var(--text-color);">導入ロードマップ</h1>
         <p class="midfd-lead" style="text-align: center; max-width: 700px; margin: 0 auto; color: var(--text-muted);">
-          <code>.NET 10 Desktop Runtime x64</code>が導入済みの環境では、以下の3ステップでMidFDを使い始められます。32bit Susie SPIプラグインを使う場合はx86 Runtimeも追加してください。未導入の場合は、起動時の案内またはMicrosoft公式ページからRuntimeを追加してください。
+          ZIP版は<code>.NET 10 Desktop Runtime x64</code>を使用します（32bit Susie SPI使用時はx86も追加）。Runtimeは同梱しません。表示言語は設定で日本語・英語を選択し、保存後にMidFDを再起動すると反映されます。
         </p>
       </div>
     </section>
@@ -47,7 +48,7 @@
     <!-- 1. Runtime導入済みなら3ステップ -->
     <section class="midfd-container" id="setup-flow" style="margin-bottom: 4.5rem;">
       <div class="midfd-section-heading">
-        <h2>Runtime導入済みなら3ステップ</h2>
+        <h2>ZIP版：Runtime導入済みなら3ステップ</h2>
       </div>
 
       <div class="midfd-roadmap">
@@ -76,9 +77,9 @@
           <div class="midfd-roadmap-num">Step 3</div>
           <div class="midfd-roadmap-title">MidFD.exeを起動</div>
           <p style="font-size: 0.9rem; line-height: 1.5; margin: 0; color: var(--text-muted);">
-            展開フォルダー内の <code>MidFD.exe</code> を起動します。初回セットアップで機能範囲を選択します。選択肢は「基本機能のみ」「便利機能まで使う（PracticalStable／推奨）」「すべての機能を使う（Full）」の3段階です。操作方式は「MidFD標準」または「FD／WinFD互換」から選べます。
+            展開フォルダー内の <code>MidFD.exe</code> を起動します。初回セットアップで機能範囲を選択します。選択肢は「基本機能のみ」「便利機能まで使う（PracticalStable／推奨）」「すべての機能を使う（Full）」の3段階です。操作方式は「MidFD標準」または「FD／WinFD互換」から選べます。インクリメンタルサーチ（@ キー／Shift＋英字）は操作方式とは独立して指定できます。FD系と卓駆★を意識した2種類の検索スタイルです。
           </p>
-          <span class="midfd-step-note">※機能範囲や操作方式は後から個別に変更できます。Workspace SnapshotはFullで既定有効ですが個別に変更できます。MarkSlotの保存・復元は通常機能、集合演算／Backup TransferはFull限定です。</span>
+          <span class="midfd-step-note">※Oキーの設定画面は左階層メニューと右の連続ページで構成されます。「全般 → 基本設定」から基本セットアップを開き直せます。機能範囲や操作方式は後から個別に変更できます。Workspace SnapshotはFullで既定有効ですが個別に変更できます。MarkSlotの保存・復元は通常機能、集合演算／Backup TransferはFull限定です。</span>
         </div>
       </div>
     </section>
@@ -143,10 +144,10 @@
       </div>
       <div class="midfd-compact-info-card">
         <p style="margin-bottom: 1.25rem; line-height: 1.6; color: var(--text-color); font-weight: 500;">
-          7-Zip、音声の外部再生に使う ffplay、外部テキストエディタ等は、<strong>初回起動後に必要に応じて連携できます。</strong>
+          7-Zip、外部テキストエディタ等は、<strong>初回起動後に必要に応じて連携できます。</strong>
         </p>
         <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">
-          Browserの動画Enter／Ctrl+Enterは内蔵MidPlayer（Media Foundation）で再生します。動画再生に ffmpeg／ffplay／ffprobe の登録は不要です。ffplayは対応音声の外部再生に使い、未検出時はWindowsの関連付けを使います。ripgrep 15.2.0は配布ZIPに同梱されています。
+          Browserの動画はEnter／Ctrl+Enter、対応音楽・MIDI・CUEはEnterで内蔵MidPlayerを開きます。内蔵対象外の対応音声（OGG／Opus等）はEnterでWindowsの関連付けを使います。音声のCtrl+Enterは未割当です。ソフトウェアMIDIでは、ビジュアライザーの従来表示と実PCM表示を切り替えられます。外部プレイヤーで開く場合はZまたは登録済み外部ツールを利用できます。ripgrep 15.2.0は配布物に同梱されています。
         </p>
         <div style="text-align: center;">
           <a href="index.html#external-tools" class="midfd-button midfd-button-secondary" style="font-size: 0.85rem; padding: 0.5rem 1rem; width: auto; display: inline-block;">外部ツール連携を見る →</a>
@@ -159,10 +160,11 @@
         <h2>旧バージョンから更新する場合</h2>
       </div>
       <div class="midfd-caution-panel">
-        <strong>QuickAccessの注意</strong>
+        <strong>更新前のバックアップ</strong>
         <div>
           <p>旧QuickAccessの<code>Commands</code>は新しい外部ツール登録へ自動移行されません。現行版は旧項目を読み込まず、通常保存時に<code>quickaccess.json</code>へ再出力しません。</p>
-          <p>更新前にMidFDを終了し、<code>MidFD.exe</code>と同じフォルダーにある<code>quickaccess.json</code>を別の場所へコピーしてください。継続利用する外部ツールの登録内容も控えておきます。</p>
+          <p>更新前にMidFDを終了し、実行フォルダー全体（Data・Backups・旧JSON・追加言語pack等）と、Installed profile使用時の <code>%LOCALAPPDATA%\MidFD</code> を別の場所へバックアップしてください。</p>
+<p>QuickAccess・MarkSlot・外部ツール定義等はSQLiteに移行します。旧JSONは正常取込後に退避され、失敗時は保全されます。新版から旧版に戻す場合は更新前のバックアップを使用してください。</p>
           <p>更新後、必要な外部ツールを設定の「外部連携」へ登録してください。旧Commandsの自動移行・復元はありません。</p>
         </div>
       </div>
@@ -186,12 +188,8 @@
         <li>対応画像をBrowserで選び、<kbd>Enter</kbd>で表示を確認します。</li>
       </ol>
       <p>「登録済みを検査」は、すでに登録しているプラグインをもう一度検査するときに使います。</p>
-      <figure class="midfd-susie-screenshot">
-        <img src="assets/images/screenshot-susie-settings.png" alt="MidFDの画像デコーダー設定画面。Susieプラグインの登録・検査・有効化と「拡張子ごとのdecoder選択」を表示"/>
-        <figcaption>画像デコーダー設定画面（登録・検査・有効化・使用先選択）</figcaption>
-      </figure>
       <div class="midfd-compact-info-card midfd-susie-runtime-note">
-        <p><strong>bit数とRuntime:</strong> <code>.spi</code>はx86／32bit、<code>.sph</code>はx64／64bitのプラグインです。MidFDには.NET 10 Desktop Runtime x64が必要で、32bitの<code>.spi</code>を使う場合はx86 Runtimeも追加します。64bitの<code>.sph</code>を使う場合、追加のx86 Runtimeは不要です。</p>
+        <p><strong>bit数とRuntime:</strong> <code>.spi</code>はx86／32bit、<code>.sph</code>はx64／64bitのプラグインです。ZIP版には.NET 10 Desktop Runtime x64が必要で、32bitの<code>.spi</code>を使う場合はx86 Runtimeも追加します。共有Runtimeの更新はMicrosoftの通常の更新経路を利用します。</p>
         <p><strong>画像形式:</strong> プラグインの登録・検査が成功しても、すべての画像を読み込めるとは限りません。8-bit BI_RGBは画像データのpixel形式であり、プラグインの32／64bitとは別の情報です。RLE8など他の圧縮形式の対応は保証されません。</p>
       </div>
     </section>

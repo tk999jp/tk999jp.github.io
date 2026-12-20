@@ -204,7 +204,7 @@
     card.appendChild(meta); renderNotes(card, release.body);
     const assets = Array.isArray(release.assets) ? release.assets : [];
     const links = document.createElement("div"); links.className = "midfd-release-history-assets";
-    for (const expected of ["MidFD-win-x64.zip", "MidFD-win-x64.zip.sha256"]) {
+    for (const expected of ["MidFD-win-x64.zip", "MidFD-win-x64.zip.sha256", "MidFD-win-x64-setup.exe", "MidFD-win-x64-setup.exe.sha256"]) {
       const asset = assets.find(entry => entry && entry.name === expected);
       const href = asset ? assetUrl(asset.browser_download_url) : "";
       if (!href) continue;

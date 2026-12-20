@@ -30,7 +30,8 @@
     <a href="releases.html">公開履歴</a>
     <a href="design.html">Design Notes</a>
     <a href="index.html#verify">確認情報</a>
-  </nav>
+    <a href="en/" lang="en">English</a>
+</nav>
 
   <main>
     <!-- Page Hero -->
@@ -196,13 +197,19 @@
             <tr>
               <td data-label="操作"><strong>Copy（コピー）</strong></td>
               <td data-label="共通キー"><kbd>C</kbd></td>
-              <td data-label="説明">コピー先の入力欄を開いてコピーを実行します。</td>
+              <td data-label="説明">対象とコピー先を確認し、確定後に即時実行します。</td>
             </tr>
             <tr>
               <td data-label="操作"><strong>Move（移動）</strong></td>
               <td data-label="共通キー"><kbd>M</kbd></td>
-              <td data-label="説明">移動先の入力欄を開いて移動を実行します。</td>
+              <td data-label="説明">対象と移動先を確認し、確定後に即時実行します。</td>
             </tr>
+            <tr>
+              <td data-label="操作"><strong>コピー・移動管理</strong></td>
+              <td data-label="共通キー"><kbd>Shift + T</kbd></td>
+              <td data-label="説明">転送の登録・実行・停止／再開と履歴。Shift＋英字方式で検索優先の場合は @ で通常コマンド優先に切り替えるか、メニューから開きます。Shift+C／Shift+Mは登録専用キーではありません。</td>
+            </tr>
+            <tr><td data-label="操作"><strong>MarkをZIP化してコピー</strong></td><td data-label="共通キー"><kbd>Ctrl + Shift + M</kbd></td><td data-label="説明">MarkをZIPにまとめ、OSのファイルクリップボードへコピーします。</td></tr>
             <tr>
               <td data-label="操作"><strong>Delete（削除）</strong></td>
               <td data-label="共通キー"><kbd>D</kbd> / <kbd>Delete</kbd></td>
@@ -269,9 +276,9 @@
               <td data-label="説明">現在のBrowser tabをrootに配下を再帰検索します。名前／内容の使い分けと結果操作は<a href="#filter-search">Filter / Search</a>を参照してください。</td>
             </tr>
             <tr>
-              <td data-label="操作"><strong>頭文字jump</strong></td>
-              <td data-label="キー"><kbd>@</kbd>の後に1文字</td>
-              <td data-label="説明">Browser一覧のfocus中、入力した1文字で始まる項目へ移動します。</td>
+              <td data-label="操作"><strong>インクリメンタルサーチ</strong></td>
+              <td data-label="キー"><kbd>@</kbd>の後に入力、または<kbd>Shift</kbd>＋英字</td>
+              <td data-label="説明">Browser一覧で名前の前方一致・同じ文字の巡回に対応します。設定「操作 → 検索・入力」で方式を選択できます。由来はFD系の検索と卓駆★を意識した検索です。@ キー方式は@で検索開始。Shift＋英字方式はShiftを押しながら入力し、@で検索優先／通常コマンド優先を切り替えます（次の@まで保持）。Shift+Tは通常コマンド優先時に使えます。</td>
             </tr>
             <tr>
               <td data-label="操作"><strong>ソート順変更</strong></td>
@@ -311,7 +318,8 @@
             <tr><td><kbd>Ctrl + Enter</kbd>（単一画像）</td><td>選択中の画像を内蔵ビューアで開き、固定表示にします。固定を解除すると、Browserの選択に追従します。</td></tr>
             <tr><td><kbd>Enter</kbd>（動画）</td><td>内蔵MidPlayerで動画を再生します。再生中／一時停止中は自動的に固定され、停止または再生終了後はBrowserの選択に追従します。</td></tr>
             <tr><td><kbd>Ctrl + Enter</kbd>（動画）</td><td>内蔵MidPlayerで動画を開きます。再生時の固定動作はEnterと同じです。</td></tr>
-            <tr><td><kbd>Enter</kbd> / <kbd>Ctrl + Enter</kbd>（対応音声）</td><td>設定済みの外部再生アプリで開きます。</td></tr>
+            <tr><td><kbd>Enter</kbd>（対応音楽・MIDI・CUE）</td><td>内蔵MidPlayerで再生します。</td></tr>
+<tr><td><kbd>Enter</kbd>（内蔵対象外の対応音声）</td><td>Windowsの関連付けで開きます。</td></tr>
             <tr><td><kbd>Z</kbd></td><td>ファイルをWindowsの関連付けで開き、フォルダーはエクスプローラーで開きます。</td></tr>
             <tr><td><kbd>E</kbd> / MidFD標準の<kbd>F4</kbd></td><td>Browserで選択中のファイルを設定済みの外部エディタで開きます。未設定の場合はMidFDの既定の動作に従います。</td></tr>
           </tbody>
@@ -527,7 +535,9 @@
             <tr><td data-label="操作"><strong>動画を開く</strong></td><td data-label="キー／UI"><kbd>Enter</kbd> / <kbd>Ctrl + Enter</kbd></td><td data-label="動作">内蔵MidPlayerで再生します。開始時はBrowser選択に追従し、再生中／一時停止中は自動固定します。</td></tr>
             <tr><td data-label="操作"><strong>固定／追従を切替</strong></td><td data-label="キー／UI">Viewerの固定button</td><td data-label="動作">手動で固定を解除すると、動画再生中でも矢印キーをBrowser選択へ送れます。次の実再生状態の変化で自動規則が再評価されます。</td></tr>
             <tr><td data-label="操作"><strong>固定中の動画操作</strong></td><td data-label="キー／UI"><kbd>←</kbd> / <kbd>→</kbd>、<kbd>↑</kbd> / <kbd>↓</kbd>、<kbd>Space</kbd></td><td data-label="動作">固定中は左右でseek、上下で音量、Spaceで一時停止／再開します。追従中の矢印はBrowser選択を移動します。</td></tr>
-            <tr><td data-label="操作"><strong>対応音声を開く</strong></td><td data-label="キー／UI"><kbd>Enter</kbd> / <kbd>Ctrl + Enter</kbd></td><td data-label="動作">ffplayで外部再生します。ffplayが見つからない場合はWindowsの関連付けを使います。</td></tr>
+            <tr><td data-label="操作"><strong>動画の対応再生速度を上げる／下げる</strong></td><td data-label="キー／UI"><kbd>Ctrl + ↑</kbd> / <kbd>Ctrl + ↓</kbd></td><td data-label="動作">再生中・一時停止中に利用できます。メニューや入力欄等ではその操作を優先します。</td></tr>
+<tr><td data-label="操作"><strong>対応音楽・MIDI・CUE</strong></td><td data-label="キー／UI"><kbd>Enter</kbd></td><td data-label="動作">内蔵MidPlayerで再生します。EQ／DSP／VIS／LISTで各機能を開きます。Browser右クリックからPlaylistへ追加できます。VIS中のEscはメニューを閉じます。</td></tr>
+<tr><td data-label="操作"><strong>内蔵対象外の対応音声</strong></td><td data-label="キー／UI"><kbd>Enter</kbd></td><td data-label="動作">Windowsの関連付けで開きます。任意の外部プレイヤーを使う場合はZまたは外部ツール登録を利用できます。</td></tr>
             <tr><td data-label="操作"><strong>動画の明示Preview</strong></td><td data-label="キー／UI"><kbd>V</kbd></td><td data-label="動作">file内容probeによるPreviewです。通常動画はBinary表示で、動画再生は行いません。Windowsの関連付けで開く場合は<kbd>Z</kbd>を使います。</td></tr>
           </tbody>
         </table>

@@ -7,6 +7,8 @@
 <meta content="FD／WinFD系の操作感を手がかりに、キーボード主体の操作、マウス、タブ、Mark、Viewerなどを備えたWindows 10／11 64bit向けファイラー「MidFD」の配布ページです。" name="description"/>
 <title>MidFD - FD／WinFD系の操作感を備えたWindowsファイラー | TK Portal</title>
 <link rel="canonical" href="https://tk999jp.github.io/midfd/"/>
+<link rel="alternate" hreflang="ja" href="https://tk999jp.github.io/midfd/"/>
+<link rel="alternate" hreflang="en" href="https://tk999jp.github.io/midfd/en/"/>
 <meta property="og:type" content="website"/>
 <meta property="og:locale" content="ja_JP"/>
 <meta property="og:site_name" content="TK Portal"/>
@@ -62,6 +64,7 @@
 <a href="releases.html">公開履歴</a>
 <a href="design.html">Design Notes</a>
 <a href="#verify">リリース情報</a>
+  <a href="en/" lang="en">English</a>
 </nav>
 <main>
 <!-- 1. Hero -->
@@ -73,14 +76,14 @@
 <img alt="MidFD" src="../assets/images/MidFD.svg"/>
 </h1>
 <h2 class="midfd-showcase-title">FD／WinFD系の操作感を手がかりに、現在のWindowsで使えるファイラー</h2>
-<p class="midfd-lead">キーボード主体の操作とマウス操作を組み合わせ、日常のファイル操作を素早く進められるWindows向けファイラーです。</p>
+<p class="midfd-lead">キーボード主体の操作とマウス操作を組み合わせ、日常のファイル操作を素早く進められるWindows向けファイラーです。転送Manager、内蔵MidPlayerによる音楽・MIDI再生、日本語・英語のUIにも対応します。表示言語は設定を保存した後、次回起動時に反映されます。</p>
 <div class="midfd-command-row">
-<a class="midfd-button midfd-button-primary" href="https://github.com/tk999jp/MidFD/releases/latest/download/MidFD-win-x64.zip" id="hero-dl-btn">通常版をダウンロード</a>
+<a class="midfd-button midfd-button-primary" href="https://github.com/tk999jp/MidFD/releases/latest/download/MidFD-win-x64.zip" id="hero-dl-btn">ZIP版をダウンロード</a>
 <a class="midfd-button midfd-button-secondary" href="https://github.com/tk999jp/MidFD/releases" rel="noopener noreferrer" target="_blank">配布元ページを見る</a>
 </div>
 <div class="midfd-runtime-note" style="margin-top:1rem;">
 <strong>動作要件:</strong>
-<span>Windows 10／11 64bit / .NET 10 Desktop Runtime x64</span>
+<span>Windows 10／11 64bit。ZIP版は .NET 10 Desktop Runtime x64 が必要。</span>
 </div>
 <p class="midfd-small-note">32bit Susie SPIプラグインを使う場合は、.NET 10 Desktop Runtime x86も必要です。</p>
 <p class="midfd-small-note">Runtime が不足している場合は <a href="guide.html">導入ガイド</a> を確認してください。</p>
@@ -99,7 +102,7 @@
 <button class="midfd-preview-button" data-midfd-preview-trigger="image-viewer" data-preview-alt="MidFD 内蔵画像Viewer" data-preview-caption="内蔵画像Viewerで表示します。Browser選択への追従と固定を切り替えられます。" data-preview-src="assets/images/screenshot-midplayer-image.png" data-preview-title="画像ビューア" type="button">画像ビューア</button>
 <button class="midfd-preview-button" data-midfd-preview-trigger="video-player" data-preview-alt="MidFD 内蔵動画Player" data-preview-caption="内蔵Playerで動画を再生します。再生・停止、seek、速度、音量を操作できます。" data-preview-src="assets/images/screenshot-midplayer-video.png" data-preview-title="動画ビューア" type="button">動画ビューア</button>
 <button class="midfd-preview-button" data-midfd-preview-trigger="settings-colors" data-preview-alt="MidFD 設定画面" data-preview-caption="設定画面の雰囲気を確認できます。" data-preview-src="assets/images/screenshot-settings-colors.png" data-preview-title="設定画面" type="button">設定画面</button>
-<button class="midfd-preview-button" data-midfd-preview-trigger="content-search" data-preview-alt="MidFD 内容検索結果画面" data-preview-caption="ファイル内容を横断検索し、ヒットしたファイル、行、列、内容を一覧で確認できます。" data-preview-src="assets/images/screenshot-content-search.png" data-preview-title="内容検索" type="button">内容検索</button>
+<button class="midfd-preview-button" data-midfd-preview-trigger="music-player" data-preview-alt="MidFD 内蔵音楽再生とPlaylist" data-preview-caption="内蔵MidPlayerで音楽・MIDI・CUEを再生し、Playlistを管理できます。" data-preview-src="assets/images/screenshot-player-music.png" data-preview-title="音楽・Playlist" type="button">音楽・Playlist</button>
 </div>
 </div>
 </div>
@@ -111,11 +114,11 @@
 </div>
 <div class="midfd-dl-grid">
 <div class="midfd-dl-card">
-<p class="midfd-kicker">通常版</p>
+<p class="midfd-kicker">Portable ZIP版</p>
 <p class="midfd-dl-filename"><code>MidFD-win-x64.zip</code></p>
 <p>ZIP を展開して <code>MidFD.exe</code> を起動するだけで使い始められます。MidFD本体はインストール不要です。動作には <code>.NET 10 Desktop Runtime x64</code> が必要ですが、導入済みの環境では追加インストールは不要です。32bit Susie SPIプラグインを使う場合は、x86 Runtimeも追加で必要です。</p>
 <div class="midfd-panel-actions">
-<a class="midfd-button midfd-button-primary" href="https://github.com/tk999jp/MidFD/releases/latest/download/MidFD-win-x64.zip" id="dl-main-btn">通常版をダウンロード</a>
+<a class="midfd-button midfd-button-primary" href="https://github.com/tk999jp/MidFD/releases/latest/download/MidFD-win-x64.zip" id="dl-main-btn">ZIP版をダウンロード</a>
 <a class="midfd-button midfd-button-secondary" href="https://github.com/tk999jp/MidFD/releases" rel="noopener noreferrer" target="_blank">配布元ページ (GitHub Releases)</a>
 </div>
 </div>
@@ -123,8 +126,8 @@
 <p class="midfd-kicker">動作要件</p>
 <ul class="midfd-req-list">
 <li><strong>OS:</strong> Windows 10／11 64bit</li>
-<li><strong>Runtime:</strong> .NET 10 Desktop Runtime x64</li>
-<li><strong>追加Runtime:</strong> 32bit Susie SPIプラグインを使う場合のみ.NET 10 Desktop Runtime x86</li>
+<li><strong>ZIP版:</strong> .NET 10 Desktop Runtime x64</li>
+<li><strong>ZIP版の追加Runtime:</strong> 32bit Susie SPIプラグインを使う場合のみ.NET 10 Desktop Runtime x86</li>
 </ul>
 <p class="midfd-small-note">起動時に「<code>Download it now</code>」ボタンが表示された場合は、そこからRuntime を追加できます。それ以外の方法は <a href="guide.html">導入ガイド</a> を参照してください。</p>
 </div>
@@ -138,27 +141,31 @@
 <div class="midfd-opref-cards">
 <div class="midfd-opref-card">
 <div class="midfd-opref-card-title">移動・タブ管理</div>
-<p>縦型／横型タブ、QuickAccess、訪問履歴を使って作業場所を切り替えられます。<a href="#vertical-tabs">タブ表示の紹介</a></p>
+<p>縦型／横型タブ、QuickAccess、訪問履歴で作業場所を切り替えられます。タブをカテゴリ間でドラッグ＆ドロップでき、UNCサーバー名から共有一覧を開けます。<a href="#vertical-tabs">タブ表示の紹介</a></p>
 </div>
 <div class="midfd-opref-card">
 <div class="midfd-opref-card-title">名前検索・内容検索</div>
-<p>一覧の絞り込み、名前検索、ファイル内容の検索に対応します。検索結果の一致箇所を外部エディタで開き、結果一覧をファイルへ出力できます。<a href="keys.html#filter-search">検索の使い分けと操作</a></p>
+<p>一覧の絞り込み、名前検索、ファイル内容の検索に対応します。FD系の @ キー検索と、卓駆★を意識した Shift＋英字検索を選べます。後者は @ で検索優先と通常操作を切り替えます。検索方式は操作Profileから独立しています。検索結果の一致箇所を外部エディタで開き、結果一覧をファイルへ出力できます。<a href="keys.html#filter-search">検索の使い分けと操作</a></p>
 </div>
 <div class="midfd-opref-card">
 <div class="midfd-opref-card-title">ファイル操作・Mark</div>
-<p>コピー・移動・削除、Mark、一括名前変更に対応します。成功したファイル操作や一括でタブを開く操作は、元に戻す／やり直す履歴に入ります。MarkSlotの集合演算とバックアップの書き出し／読み込みはFull限定です。<a href="keys.html">キー操作を見る</a></p>
+<p>コピー・移動・削除、Mark、一括名前変更に対応します。転送Manager（通常コマンド優先時のShift+T）でD&D登録、停止・中止・再開、実行結果を管理できます。通常C／Mは宛先確定後に即時実行し、管理転送を安全な境界で割り込んだ場合は残作業を再開します。成功したファイル操作や一括でタブを開く操作は、元に戻す／やり直す履歴に入ります。MarkSlotの集合演算とバックアップの書き出し／読み込みはFull限定です。<a href="keys.html">キー操作を見る</a></p>
 </div>
 <div class="midfd-opref-card">
-<div class="midfd-opref-card-title">画像・動画ビューアー</div>
-<p>画像は内蔵ビューアー、動画はMidPlayerで開けます。有効にしたSusieプラグインが対応する画像形式も表示できます。<a href="keys.html#browser-media">開き方</a>／<a href="guide.html#susie-plugins">Susieプラグインの登録方法</a></p>
+<div class="midfd-opref-card-title">Windowsシェル連携</div>
+<p>Windows標準の右クリックメニューにMidFDの機能を統合。独自項目はサブメニューまたは直接表示を選択でき、SendTo・利用可能なシェル拡張・ショートカット作成を利用できます。<a href="https://github.com/tk999jp/MidFD/blob/main/UserDocs/USER_GUIDE.md#windowsシェル連携">使い方</a></p>
 </div>
 <div class="midfd-opref-card">
-<div class="midfd-opref-card-title">圧縮・外部ツール</div>
-<p>7-Zip連携で書庫を操作できます。対応音声はffplayで外部再生でき、外部エディタなども必要に応じて登録できます。<a href="#external-tools">外部ツールの紹介</a></p>
+<div class="midfd-opref-card-title">内蔵MidPlayer</div>
+<p>画像・動画・対応音楽・MIDI・CUEを内蔵MidPlayerで開けます。BrowserからのPlaylist追加、M3U／M3U8、EQ、DSP、ReplayGain、7種類のビジュアライザーと3段階の演出強度、MIDIの鍵盤／ピアノロール／落下ノーツ／MelodyTap、SoundFont音量自動補正を利用できます。ソフトウェアMIDIでは、ビジュアライザーの従来表示と実PCM表示を切り替えられます。有効にしたSusieプラグインが対応する画像形式も表示できます。<a href="keys.html#browser-media">開き方</a>／<a href="guide.html#susie-plugins">Susieプラグインの登録方法</a></p>
+</div>
+<div class="midfd-opref-card">
+<div class="midfd-opref-card-title">圧縮・ZIP連携</div>
+<p>7-Zip連携や内蔵fallbackで書庫を操作。まとめて／個別圧縮、出力プレビュー、進捗表示、Drag ZIP、Mark対象をZIP化するクリップボードコピーに対応します。<a href="#external-tools">外部ツールの紹介</a></p>
 </div>
 <div class="midfd-opref-card">
 <div class="midfd-opref-card-title">Workspace・操作カスタマイズ</div>
-<p>Workspace Snapshotで作業環境を保存・復元できます。入力割り当て、Functionバー、配色や表示を調整できます。SnapshotはFullで既定有効、個別に変更できます。</p>
+<p>Workspace Snapshotで作業環境を保存・復元できます。入力割り当て、Functionバー、配色を6カテゴリの階層設定画面で調整できます。SnapshotはFullで既定有効、個別に変更できます。</p>
 </div>
 </div>
 </section>
@@ -170,7 +177,7 @@
 <img alt="MidFDの縦型タブ画面" class="midfd-feature-spotlight-image" src="assets/images/screenshot-vertical-tabs.png"/>
 <div class="midfd-feature-spotlight-copy">
 <p>縦型ではタブを左側にまとめ、カテゴリごとに複数の作業場所を整理できます。従来の横型表示も引き続き利用でき、画面上部のタブとカテゴリから作業場所を切り替えられます。</p>
-<p>初回セットアップでは「縦型（推奨）」と横型から選択できます。</p>
+<p>初回セットアップでは「縦型（推奨）」と横型から選択できます。通常タブはパス・Mark・履歴等を維持したまま別カテゴリへドラッグ＆ドロップできます。</p>
 </div>
 </div>
 </section>
@@ -211,7 +218,7 @@
 <h2>外部ツールとの柔軟な連携</h2>
 </div>
 <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem auto; color: var(--text-muted);">
-外部ツールは<strong>初回起動の必須条件ではありません。</strong> 必要になったら後から設定の「外部連携」タブに登録し、MidFDから素早く呼び出すことができます。
+外部ツールは<strong>初回起動の必須条件ではありません。</strong> 必要になったら後から設定の「外部連携」に登録し、MidFDから素早く呼び出すことができます。
 </p>
 <div class="midfd-optional-tools">
 <a href="https://www.7-zip.org/" target="_blank" rel="noopener noreferrer" class="midfd-optional-tool-card">
@@ -223,14 +230,7 @@
 <div class="midfd-card-cta">公式サイトを開く ↗ <span class="midfd-external-badge">外部サイト</span></div>
 </a>
 
-<a href="https://ffmpeg.org/download.html" target="_blank" rel="noopener noreferrer" class="midfd-optional-tool-card">
-<div>
-<div class="midfd-optional-tool-type">Media</div>
-<div class="midfd-optional-tool-name">ffmpeg / ffplay / ffprobe</div>
-<div class="midfd-optional-tool-desc"><code>ffplay</code>は音声の外部再生に使います。Browserの動画Enter／Ctrl+Enterは内蔵MidPlayer（Media Foundation）で再生し、動画再生に<code>ffplay</code>、<code>ffmpeg</code>、<code>ffprobe</code>の登録は必要ありません。</div>
-</div>
-<div class="midfd-card-cta">ダウンロードページを開く ↗ <span class="midfd-external-badge">外部サイト</span></div>
-</a>
+
 
 <div class="midfd-optional-tool-card">
 <div>
@@ -246,12 +246,13 @@
 <section class="midfd-container" style="margin-bottom: 4.5rem;">
 <div class="midfd-section-heading">
 <h2>詳細ガイド</h2>
+<p><a href="https://github.com/tk999jp/MidFD/blob/main/documents.md">日本語の機能・操作マニュアル</a> ／ <a href="en/" lang="en">English documentation</a></p>
 </div>
 <div class="midfd-dl-grid">
 <div class="midfd-dl-card">
 <p class="midfd-kicker">導入・セットアップ</p>
 <div class="midfd-opref-card-title" style="font-size: 1.25rem; font-weight: bold; margin-bottom: 0.5rem;">導入ガイド</div>
-<p style="margin-bottom: 1.5rem;">ZIP の展開・起動手順、.NET Runtime の導入手順。外部連携ツールの初期設定やトラブルシューティングまでを解説しています。</p>
+<p style="margin-bottom: 1.5rem;">ZIP版の導入、既存ユーザーの更新・データ保全、外部ツールの初期設定やトラブルシューティングを解説します。</p>
 <div class="midfd-panel-actions">
 <a class="midfd-button midfd-button-primary" href="guide.html">導入ガイドを見る</a>
 </div>
@@ -276,7 +277,7 @@
 <div>
 <p class="midfd-kicker">Release verification</p>
 <h2>リリース情報</h2>
-<p>配布元、ファイル名、サイズ、公開日時、SHA256 の取得状態を表示します。</p>
+<p>最新の公開Releaseと、実際に存在する配布物のファイル名・サイズ・SHA256を表示します。</p>
 <p class="midfd-release-status" data-midfd-release-status="">GitHub Releases からリリース情報を取得しています。</p>
 </div>
 <div class="midfd-proof-list">
@@ -284,7 +285,7 @@
 <div><span>ファイル名</span><strong data-midfd-release-field="asset-name">MidFD-win-x64.zip</strong></div>
 <div data-midfd-release-row="asset-size" hidden=""><span>サイズ</span><strong data-midfd-release-field="asset-size"></strong></div>
 <div><span>Release</span><strong data-midfd-release-field="tag">取得中</strong></div>
-<div><span>Runtime</span><strong>.NET 10 Desktop Runtime x64</strong></div>
+<div><span>ZIP版 Runtime</span><strong>.NET 10 Desktop Runtime x64</strong></div>
 <div data-midfd-release-row="published-at"><span>公開日時</span><strong data-midfd-release-field="published-at">取得中</strong></div>
 <div data-midfd-release-row="product-version" hidden=""><span>ProductVersion</span><code data-midfd-release-field="product-version"></code></div>
 <div data-midfd-release-row="sha256" hidden=""><span>SHA256</span><div class="midfd-proof-value-group"><code data-midfd-release-field="sha256"></code><small>GitHub Releases asset digest より取得</small></div><button class="midfd-copy-button" data-copy-value="" data-midfd-copy-field="sha256" hidden="" type="button">コピー</button></div>
@@ -347,7 +348,7 @@
 </div>
 </footer>
 <script src="../assets/js/midfd.js?v=20260705c"></script>
-<script src="../assets/js/midfd-release.js?v=20260705b"></script>
+<script src="../assets/js/midfd-release.js?v=20261215a"></script>
   <script src="../assets/js/main.js"></script>
 </body>
 </html>

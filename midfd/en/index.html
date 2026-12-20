@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MidFD is a lightweight, keyboard-oriented file manager for Windows, inspired by FD.">
+<title>MidFD — Windows file manager | TK Portal</title>
+<link rel="canonical" href="https://tk999jp.github.io/midfd/en/">
+<link rel="alternate" hreflang="ja" href="https://tk999jp.github.io/midfd/">
+<link rel="alternate" hreflang="en" href="https://tk999jp.github.io/midfd/en/">
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body class="midfd-page midfd-redesign">
+<header class="midfd-site-header"><div class="nav-container"><a class="site-title" href="../../">TK Portal</a><ul class="nav-links"><li><a href="../../">Home</a></li><li><a class="active" href="./">MidFD</a></li><li><a href="../" lang="ja">日本語</a></li></ul></div></header>
+<nav class="midfd-local-nav" aria-label="MidFD navigation"><a href="#download">Download</a><a href="#features">Features</a><a href="#guide">Documentation</a><a href="#verify">Verification</a><a href="../" lang="ja">日本語</a></nav>
+<main>
+<section class="midfd-showcase" id="download"><div class="midfd-container midfd-showcase-grid">
+<div class="midfd-showcase-copy"><p class="midfd-kicker">Official download page</p><h1 class="midfd-logo-heading"><img alt="MidFD" src="../../assets/images/MidFD.svg"></h1>
+<h2 class="midfd-showcase-title">A lightweight, keyboard-oriented file manager for Windows</h2>
+<p class="midfd-lead">Inspired by FD and WinFD, with modern tabs, file search, transfer management and embedded media playback.</p>
+<div class="midfd-command-row"><a class="midfd-button midfd-button-primary" href="https://github.com/tk999jp/MidFD/releases/latest/download/MidFD-win-x64.zip">Download ZIP</a><a class="midfd-button midfd-button-secondary" href="https://github.com/tk999jp/MidFD/releases">All releases</a></div>
+<p class="midfd-runtime-note">Windows 10 / 11 x64 · .NET 10 Desktop Runtime x64</p><p class="midfd-small-note">Install the x86 Desktop Runtime as well if using 32-bit Susie plugins. The runtime is not included. <a href="https://dotnet.microsoft.com/download/dotnet/10.0">Microsoft runtime download</a>.</p>
+<p class="midfd-small-note">Use the executable release ZIP, not the source code archive.</p></div>
+<div class="midfd-product-stage"><img class="midfd-product-shot" alt="MidFD vertical-tab browser" src="../assets/images/screenshot-vertical-tabs.png"><div class="midfd-product-caption"><strong>Vertical tabs</strong><span>Organize working folders by tabs and categories. Existing release screenshot.</span></div></div>
+</div></section>
+<section class="midfd-container" id="features" style="margin-bottom:4rem"><div class="midfd-section-heading"><h2>Features</h2></div>
+<div class="midfd-opref-cards">
+<div class="midfd-opref-card"><div class="midfd-opref-card-title">Browser and navigation</div><p>Vertical/horizontal tabs, cross-category tab drag-and-drop, QuickAccess, directory/tab history and UNC server-root share listing.</p></div>
+<div class="midfd-opref-card"><div class="midfd-opref-card-title">File operations</div><p>Copy, move, rename and delete; batch rename, transfer registration by drag-and-drop, stop/abort/resume and history, priority immediate transfers, supported undo/redo and managed trash.</p></div>
+<div class="midfd-opref-card"><div class="midfd-opref-card-title">Search</div><p>List filtering, recursive name and content search with bundled ripgrep, result preview and external editor integration. Choose FD-inspired @-key or Takku (卓駆★)-inspired Shift-letter incremental search independently of the operation layout. In Shift + letter mode, @ switches between search and commands.</p></div>
+<div class="midfd-opref-card"><div class="midfd-opref-card-title">Windows shell integration</div><p>Native shell context menus with configurable MidFD submenu or direct items, SendTo, applicable shell extensions and shortcut creation.</p></div>
+<div class="midfd-opref-card"><div class="midfd-opref-card-title">Embedded media</div><p>Image, video, music, MIDI and CUE playback, browser-to-playlist integration, M3U/M3U8, EQ, DSP, ReplayGain, seven visualizers with three intensity levels, MIDI displays and automatic SoundFont volume calibration. Software MIDI PCM visualization; optional Susie and SoundFont/SFZ files. Video uses Media Foundation.</p></div>
+<div class="midfd-opref-card"><div class="midfd-opref-card-title">Marks and workspace</div><p>Mark/MarkSlot, Full-profile set operations and backup transfer, workspace snapshots and shared SQLite user data.</p></div>
+<div class="midfd-opref-card"><div class="midfd-opref-card-title">Settings</div><p>Japanese and English interface, OS-language selection and extra language packs, Standard and FD/WinFD-compatible layouts, resizable six-category settings pages and section navigation.</p></div>
+<div class="midfd-opref-card"><div class="midfd-opref-card-title">Archives and tools</div><p>Optional 7-Zip, combined/individual packing, output preview and progress, Drag ZIP and ZIP clipboard copy. External editors, command palette and custom tools are available. The Standard package does not include Full or standalone player binaries.</p></div>
+</div></section>
+<section class="midfd-container" id="guide" style="margin-bottom:4rem"><div class="midfd-section-heading"><h2>Getting started</h2></div>
+<ol><li>Extract the ZIP completely into a writable folder.</li><li>Install the required .NET Desktop Runtime if necessary.</li><li>Run MidFD.exe and choose your feature profile, operation layout, tabs, colors and search mode.</li></ol>
+<p>Use Enter to open an item, V for content-based preview, Z for the Windows default application, C/M to copy/move, Shift+T for transfer management (command priority), and O for settings.</p>
+<p>Before updating, close MidFD and back up the entire application folder and active profile data. Do not replace the data directory.</p>
+<ul>
+<li><a href="https://github.com/tk999jp/MidFD/blob/main/documents_en.md">English overview</a></li>
+<li><a href="https://github.com/tk999jp/MidFD/blob/main/UserDocs/en/INSTALL.md">Installation and updates</a></li>
+<li><a href="https://github.com/tk999jp/MidFD/blob/main/UserDocs/en/USER_GUIDE.md">User guide</a></li>
+<li><a href="https://github.com/tk999jp/MidFD/blob/main/UserDocs/en/KEYBINDINGS.md">Key bindings</a></li>
+<li><a href="https://github.com/tk999jp/MidFD/blob/main/UserDocs/en/PROFILES.md">Profiles and settings</a></li>
+<li><a href="https://github.com/tk999jp/MidFD/blob/main/CHANGELOG_en.md">Changelog</a></li>
+</ul></section>
+<section class="midfd-container" id="verify" style="margin-bottom:4rem"><div class="midfd-section-heading"><h2>Release verification</h2></div>
+<p data-midfd-release-status role="status" aria-live="polite">Loading GitHub release information. If unavailable, use the release page.</p>
+<div class="midfd-release-grid"><div><span>File: </span><strong data-midfd-release-field="asset-name">MidFD-win-x64.zip</strong></div><div><span>Release: </span><strong data-midfd-release-field="tag">See GitHub Releases</strong></div><div data-midfd-release-row="asset-size" hidden><span>Size: </span><strong data-midfd-release-field="asset-size"></strong></div><div data-midfd-release-row="published-at" hidden><span>Published: </span><strong data-midfd-release-field="published-at"></strong></div><div data-midfd-release-row="product-version" hidden><span>ProductVersion: </span><code data-midfd-release-field="product-version"></code></div><div data-midfd-release-row="sha256" hidden><span>SHA-256: </span><code style="overflow-wrap:anywhere" data-midfd-release-field="sha256"></code></div></div>
+<p><a href="https://github.com/tk999jp/MidFD/releases/latest/download/MidFD-win-x64.zip.sha256">Download checksum</a> · <a href="https://github.com/tk999jp/MidFD/releases">GitHub Releases</a>. Compare with <code>Get-FileHash -Algorithm SHA256 .\MidFD-win-x64.zip</code>. A checksum does not prove publisher signature.</p></section>
+<section class="midfd-container" style="margin-bottom:4rem"><div class="midfd-section-heading"><h2>Support and license</h2></div><p>MidFD is independent software under Apache License 2.0, provided without warranty. Back up important data. <a href="https://github.com/tk999jp/MidFD/issues">Report issues</a> in Japanese or English; include your release, profile, search mode and reproduction steps without private data.</p></section>
+</main><footer><div class="footer-container"><div class="footer-info"><div class="footer-info-brand">MidFD Project</div><p>© 2026 tk999jp. <a href="../" lang="ja">日本語</a> · <a href="https://github.com/tk999jp/MidFD">GitHub</a></p></div></div></footer>
+<script src="../../assets/js/midfd-release.js?v=20261215a"></script>
+</body></html>

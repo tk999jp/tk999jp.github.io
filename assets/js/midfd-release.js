@@ -24,6 +24,24 @@ function extractReleaseHighlights(body) {
   const RELEASE_API_URL = "https://api.github.com/repos/tk999jp/MidFD/releases/latest";
   const RELEASES_PAGE_URL = "https://github.com/tk999jp/MidFD/releases";
   const ASSET_NAME = "MidFD-win-x64.zip";
+  const isEnglish = document.documentElement.lang.toLowerCase().startsWith("en");
+  const localized = (ja, en) => isEnglish ? en : ja;
+
+  function safeAssetUrl(value) {
+    try {
+      const url = new URL(value);
+      return url.origin === "https://github.com" && url.pathname.startsWith("/tk999jp/MidFD/releases/download/") ? url.href : "";
+    } catch { return ""; }
+  }
+
+  function setAssetLink(selector, href) {
+    document.querySelectorAll(selector).forEach((link) => {
+      link.hidden = !href;
+      link.style.display = href ? "" : "none";
+      if (href) link.href = href;
+      else link.removeAttribute("href");
+    });
+  }
 
   function setText(field, value) {
     document.querySelectorAll(`[data-midfd-release-field="${field}"]`).forEach((element) => {
@@ -97,7 +115,8 @@ function extractReleaseHighlights(body) {
     if (!digest || typeof digest !== "string") {
       return "";
     }
-    return digest.replace(/^sha256:/i, "").trim().toUpperCase();
+    const normalized = digest.replace(/^sha256:/i, "").trim().toUpperCase();
+    return /^[0-9A-F]{64}$/.test(normalized) ? normalized : "";
   }
 
   function formatAssetSize(value) {
@@ -123,15 +142,14 @@ function extractReleaseHighlights(body) {
     if (statusNodes.length === 0) {
       return;
     }
-
     if (window.location.protocol === "file:") {
-      setText("tag", "GitHub Releasesで確認");
+      setText("tag", localized("GitHub Releasesで確認", "See GitHub Releases"));
       toggleRow("published-at", false);
       toggleRow("product-version", false);
       toggleRow("asset-size", false);
       toggleRow("sha256", false);
       setCopyField("sha256", "");
-      setStatus("ローカルファイル表示では確認情報を取得しません。GitHub Releasesで確認してください。");
+      setStatus(localized("ローカルファイル表示では確認情報を取得しません。GitHub Releasesで確認してください。", "Release information is not fetched for local files. See GitHub Releases."));
       return;
     }
 
@@ -147,13 +165,12 @@ function extractReleaseHighlights(body) {
       }
 
       const release = await response.json();
-      const asset = Array.isArray(release.assets)
-        ? release.assets.find((item) => item && item.name === ASSET_NAME)
-        : null;
+      const assets = Array.isArray(release.assets) ? release.assets : [];
+      const asset = assets.find((item) => item && item.name === ASSET_NAME);
 
       renderReleaseHighlights(release);
 
-      setText("tag", release.tag_name || "GitHub Releasesで確認");
+      setText("tag", release.tag_name || localized("GitHub Releasesで確認", "See GitHub Releases"));
       setText("asset-name", asset?.name || ASSET_NAME);
 
       const assetSize = formatAssetSize(asset?.size);
@@ -189,21 +206,20 @@ function extractReleaseHighlights(body) {
         } else {
           setCopyField("sha256", "");
         }
-        setStatus("GitHub Releases の asset size／digest から確認情報を表示しています。");
+        setStatus(localized("GitHub Releases の asset size／digest から確認情報を表示しています。", "Showing verification information from the GitHub release asset."));
       } else {
-        toggleRow("asset-size", false);
         toggleRow("sha256", false);
         setCopyField("sha256", "");
-        setStatus("GitHub Releases から公開情報を表示しています。SHA256は取得できませんでした。");
+        setStatus(localized("GitHub Releases から公開情報を表示しています。ZIPのSHA256は取得できませんでした。", "Release information loaded, but the ZIP SHA-256 is unavailable. Check the release page."));
       }
     } catch {
-      setText("tag", "GitHub Releasesで確認");
+      setText("tag", localized("GitHub Releasesで確認", "See GitHub Releases"));
       toggleRow("published-at", false);
       toggleRow("product-version", false);
       toggleRow("asset-size", false);
       toggleRow("sha256", false);
       setCopyField("sha256", "");
-      setStatus("取得できませんでした。GitHub Releasesで確認してください。");
+      setStatus(localized("取得できませんでした。GitHub Releasesで確認してください。", "Release information could not be loaded. See GitHub Releases."));
     }
   }
 
