@@ -10,6 +10,19 @@
     return null;
   }
 
+  function readQueryLang() {
+    try {
+      if (typeof window.URLSearchParams === 'function') {
+        var params = new window.URLSearchParams(window.location.search);
+        return normalizeLang(params.get('lang'));
+      }
+      var match = /[?&]lang=(ja|en)(?:&|$)/i.exec(window.location.search || '');
+      return match ? normalizeLang(match[1].toLowerCase()) : null;
+    } catch (_err) {
+      return null;
+    }
+  }
+
   function readSavedLang() {
     try {
       return normalizeLang(window.localStorage.getItem(STORAGE_KEY));
@@ -61,8 +74,12 @@
     if (!isAutoRedirectPath(window.location.pathname)) {
       return;
     }
+    var queryLang = readQueryLang();
+    if (queryLang) {
+      saveLang(queryLang);
+    }
     var savedLang = readSavedLang();
-    var targetLang = savedLang || detectBrowserLang();
+    var targetLang = queryLang || savedLang || detectBrowserLang();
     if (targetLang !== 'en') {
       return;
     }
